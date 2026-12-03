@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local data and database
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/processed_demo/*
+*.duckdb
+*.db
+
+# Secrets
+.env
+kaggle.json
+
+# OS/editor
+.DS_Store
+.vscode/
